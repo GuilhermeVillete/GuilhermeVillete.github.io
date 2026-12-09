@@ -43,6 +43,16 @@ article:hover .proj-img{transform:scale(1.06)}
 @media (prefers-reduced-motion:reduce){.grad-seg{animation:none}}
 </style>
 <style>html{scroll-behavior:smooth}img{max-width:100%}a.btn-mail:hover{background:rgba(201,164,92,.12);color:#F2EDE8}
+.contatos{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.contatos>a{flex-direction:column;text-align:center;justify-content:flex-start;padding:20px 12px!important;gap:12px!important;transition:border-color .2s,transform .2s}
+.contatos>a>span:first-child{flex-shrink:0}
+.contatos>a>span:last-child{align-items:center}
+.contatos strong{font-size:15px!important}
+.contatos>a>span:last-child>span{font-size:13px!important;overflow-wrap:anywhere}
+.contatos>a:hover{transform:translateY(-2px)}
+@media (max-width:900px){.contatos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.contatos{grid-template-columns:minmax(0,1fr)}.contatos>a{flex-direction:row;text-align:left;padding:16px!important}.contatos>a>span:last-child{align-items:flex-start}}
+.contatos>a:hover{border-color:#C9A45C!important}
 </style>
 </head>
 <body>
@@ -101,7 +111,7 @@ Falar no WhatsApp</a>
 </section>
 
 <section style="max-width: 1160px; margin: 0 auto; padding: 8px 32px 72px">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div class="contatos" style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="https://wa.me/5561982319700" style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 12px; background: #141216; border: 1px solid #2A2226; color: #F2EDE8" target="_blank" rel="noopener noreferrer">
 <span style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #C9A45C; color: #E2C58A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg></span>
 <span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 16px">WhatsApp comercial</strong><span style="font-size: 14px; color: #A8A0A0">(61) 98231-9700</span></span></a>
@@ -111,6 +121,9 @@ Falar no WhatsApp</a>
 <a href="https://www.linkedin.com/in/guilherme-villete-311058255/" style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 12px; background: #141216; border: 1px solid #2A2226; color: #F2EDE8" target="_blank" rel="noopener noreferrer">
 <span style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #C9A45C; color: #E2C58A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"></path></svg></span>
 <span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 16px">LinkedIn</strong><span style="font-size: 14px; color: #A8A0A0">Guilherme Villete</span></span></a>
+<a href="mailto:nooblabel007@gmail.com?subject=Contato%20pelo%20site" style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 12px; background: #141216; border: 1px solid #2A2226; color: #F2EDE8">
+<span style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #C9A45C; color: #E2C58A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 16px">E-mail</strong><span style="font-size: 14px; color: #A8A0A0">nooblabel007@gmail.com</span></span></a>
 <a href="https://guilhermevillete.github.io/controltotal/" style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 12px; background: #141216; border: 1px solid #2A2226; color: #F2EDE8" target="_blank" rel="noopener noreferrer">
 <span style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #C9A45C; color: #E2C58A; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg></span>
 <span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 16px">Baixar ControlTotal</strong><span style="font-size: 14px; color: #A8A0A0">Instalador para Windows</span></span></a>
